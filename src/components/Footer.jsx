@@ -2,9 +2,8 @@ function Footer() {
   return (
     <footer className="footer">
       <p>
-        © {new Date().getFullYear()} Alex Vu
+        &copy; {new Date().getFullYear()} Alex Vu &bull; Built with React &amp; Vite &bull; Ottawa, ON
       </p>
-
     </footer>
   );
 }

@@ -1,192 +1,120 @@
+import { Code2, ExternalLink, FolderGit2 } from "lucide-react";
+
 const projects = [
   {
-    title: "Food Bank Dashboard",
+    title: "RiffAlong — Guitar Music Transposer",
     description:
-      "A React-PowerBI-based dashboard designed to manage food bank information, reports, applications, referrals, and analytics.",
-    technologies: [
-      "React",
-      "JavaScript",
-      "REST API",
-      "Power BI",
-      "Microsoft Azure"
-
-    ],
+      "Android app deployed on Google Play backed by a FastAPI service running Librosa CQT chroma with beat-synchronous framing and Viterbi decoding, trained with Sonic Visualizer .lab chord files.",
+    technologies: ["Kotlin", "Android Studio", "FastAPI", "Librosa", "Python", "Azure"],
+    github: "https://github.com/Alexvu31/RiffAlong",
+    demo: "https://play.google.com/store/apps/details?id=riff.along.app",
+    demoLabel: "Google Play"
+  },
+  {
+    title: "Ottawa Food Bank — Wrap Around Support Dashboard",
+    description:
+      "Full-stack capstone web app improving data compilation workflows for the Ottawa Food Bank. Includes form submissions, success stories, challenges, audit log, admin panel, and MSAL/Google Direct Auth.",
+    technologies: ["React", "Node.js", "Tailwind CSS", "MySQL", "Microsoft Azure", "Power BI"],
     github: "https://github.com/LBaas2/Wrap-Around-Support-Initiative-Data-Dashboard",
-    demo: "#"
+    demo: null
   },
-
   {
-    title: "Bouncer Management System",
+    title: "AI Security Chatbot (AWS CI/CD 2nd Place)",
     description:
-      "A Jakarta EE application featuring JSF pages, JPA persistence, REST services, authentication, and database integration.",
-    technologies: [
-      "Java",
-      "Jakarta EE",
-      "JSF",
-      "JPA",
-      "REST"
-    ],
-    github: "https://github.com/JCoakeley/CST8128-Assignment-2",
-    demo: "#"
+      "Local multi-document AI chatbot with a RAG pipeline and integrated security & chaos testing dashboard. Awarded 2nd place at an AWS CI/CD hackathon for red-teaming the Ollama PDF-parsing chatbot.",
+    technologies: ["React", "Flask", "Ollama", "RAG", "ChromaDB", "Python"],
+    github: "https://github.com/CanadaDevOpsCommunity2025/DevOps-For-Gen-AI--Ottawa-2026--Team-1-The-Hallucinators",
+    demo: null
   },
-
   {
-    title: "Smart Room Automation",
+    title: "Shadow Branch Analyzer (CIPS/IBM 1st Place)",
     description:
-      "An Arduino-based environmental monitoring and automation system using sensors, displays, LEDs, a motor, and Node-RED.",
-    technologies: [
-      "Arduino",
-      "C++",
-      "I2C",
-      "Sensors",
-      "Node-RED"
-    ],
-    github: "https://github.com/Alexvu31/Arduino-Smart-Room",
-    demo: "#"
+      "Awarded 1st place at the CIPS/IBM hackathon: an application that reads export files and outputs the contents of a shadow branch as a structured chat log.",
+    technologies: ["Hackathon Winner", "Export Parsing", "Chat Log Engine"],
+    github: "https://github.com/Alexvu31/Minhnions-IBM-Hackathon",
+    demo: null
   },
-
   {
     title: "Structural — Civil Engineering DSL Compiler",
     description:
-      "A compiler for a Prolog-based domain-specific language targeting civil engineering, featuring a full pipeline with reader, scanner, parser, coder, and writer stages.",
-    technologies: [
-      "C",
-      "Compilers",
-      "Prolog",
-      "DSL",
-      "Visual Studio"
-    ],
+      "A compiler for a Prolog-based domain-specific language targeting civil engineering, featuring reader, scanner, parser, coder, and writer stages.",
+    technologies: ["C", "Compilers", "Prolog", "DSL", "Visual Studio"],
     github: "https://github.com/wwwportal/Structural",
-    demo: "#"
+    demo: null
   },
-
   {
-    title: "AI Security Chatbot",
+    title: "Bouncer Management System",
     description:
-      "A fully local, multi-document-aware AI security chatbot with RAG pipeline and an integrated security and chaos testing dashboard that remembers every PDF uploaded. Upload PDFs, ask questions, and run automated security tests.",
-    technologies: [
-      "React",
-      "Flask",
-      "Ollama",
-      "RAG",
-      "ChromaDB",
-      "Python"
-    ],
-    github: "https://github.com/CanadaDevOpsCommunity2025/DevOps-For-Gen-AI--Ottawa-2026--Team-1-The-Hallucinators",
-    demo: "#"
+      "A Jakarta EE enterprise application featuring JSF pages, JPA persistence, REST services, authentication, and database integration.",
+    technologies: ["Java", "Jakarta EE", "JSF", "JPA", "REST"],
+    github: "https://github.com/JCoakeley/CST8128-Assignment-2",
+    demo: null
   },
-
   {
-    title: "Inventory Management System",
+    title: "Smart Room Automation",
     description:
-      "A C++ desktop application with a GUI built using the Nana library for managing inventory data stored in text and JSON files.",
-    technologies: [
-      "C++",
-      "Nana GUI",
-      "JSON",
-      "Visual Studio"
-    ],
+      "An Arduino-based environmental monitoring and automation system using I2C sensors, displays, LEDs, a motor, and Node-RED.",
+    technologies: ["Arduino", "C++", "I2C", "Sensors", "Node-RED"],
+    github: "https://github.com/Alexvu31/Arduino-Smart-Room",
+    demo: null
+  },
+  {
+    title: "Inventory Management & QubitTouchdown",
+    description:
+      "Desktop and game software projects: a C++ Nana GUI inventory manager with JSON persistence, and an interactive Java card game backed by SQLite.",
+    technologies: ["C++", "Nana GUI", "Java", "SQLite", "JSON"],
     github: "https://github.com/Alexvu31/Inventory-Management-System",
-    demo: "#"
-  },
-
-  {
-    title: "Riff Along",
-    description:
-      "This is an application that features a song analyzer that sends the analyzed file to a server and then outputs back the chords to play the song. Chromatic tuner and ultimate guitar/spotify functionalities included.",
-    technologies: [
-      "Microsoft Azure",
-      "Kotlin",
-      "Android Studio",
-    ],
-    github: "https://github.com/Alexvu31/RiffAlong",
-    demo: "#"
-  },
-
-  {
-    title: "QubitTouchdown",
-    description:
-      "An interactive card game built in Java with a SQLite database backend for persisting game state and player data.",
-    technologies: [
-      "Java",
-      "SQLite",
-      "Eclipse"
-    ],
-    github: "https://github.com/Alexvu31/QubitTouchdown",
-    demo: "#"
+    demo: null
   }
 ];
 
 function Projects() {
   return (
-    <section id="projects" className="section">
-
+    <section id="projects" className="section section-elevated">
       <div className="section-container">
-
         <div className="section-heading">
-          <p>What I've built</p>
+          <span className="section-kicker">
+            <FolderGit2 size={14} />
+            Selected Builds
+          </span>
           <h2>Projects</h2>
         </div>
 
         <div className="projects-grid">
-
           {projects.map((project, index) => (
+            <article className="project-card" key={project.title}>
+              <div>
+                <div className="project-top">
+                  <span className="project-number">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
 
-            <article
-              className="project-card"
-              key={project.title}
-            >
-
-              <div className="project-top">
-
-                <div className="project-number">
-                  0{index + 1}
+                  <div className="project-links">
+                    <a href={project.github} target="_blank" rel="noreferrer">
+                      <Code2 size={14} />
+                      GitHub
+                    </a>
+                    {project.demo && (
+                      <a href={project.demo} target="_blank" rel="noreferrer">
+                        <ExternalLink size={14} />
+                        {project.demoLabel || "Live"}
+                      </a>
+                    )}
+                  </div>
                 </div>
 
-                <div className="project-links">
-
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    GitHub
-                  </a>
-
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Demo
-                  </a>
-
-                </div>
-
+                <h3>{project.title}</h3>
+                <p>{project.description}</p>
               </div>
-
-              <h3>{project.title}</h3>
-
-              <p>
-                {project.description}
-              </p>
 
               <div className="project-technologies">
-
-                {project.technologies.map((technology) => (
-                  <span key={technology}>
-                    {technology}
-                  </span>
+                {project.technologies.map((tech) => (
+                  <span key={tech}>{tech}</span>
                 ))}
-
               </div>
-
             </article>
-
           ))}
-
         </div>
-
       </div>
     </section>
   );

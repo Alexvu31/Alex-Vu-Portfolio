@@ -1,41 +1,40 @@
+import { Mail } from "lucide-react";
+
 function Contact() {
   return (
     <section id="contact" className="section">
-
-      <div className="section-container contact-container">
-
+      <div className="section-container">
         <div className="section-heading">
-          <p>Let's connect</p>
+          <span className="section-kicker">
+            <Mail size={14} />
+            Let&apos;s Connect
+          </span>
           <h2>Contact Me</h2>
+          <p className="section-subtitle">
+            Based in Ottawa, ON (bilingual EN/FR). Always open to software engineering roles,
+            collaborations, or chatting about guitar and music tech.
+          </p>
         </div>
 
-        <p className="contact-description">
-          I'm always interested in discussing software development,
-          technology, projects, and new opportunities.
-        </p>
-
         <div className="contact-links">
+          <a href="mailto:alexvu31@hotmail.com" className="contact-card">
+            <span>Personal Email</span>
+            <strong>alexvu31@hotmail.com</strong>
+          </a>
 
-          <a
-            href="mailto:your-email@example.com"
-            className="contact-card"
-          >
-            <div>
-              <span>Email</span>
-              <strong>alexvu31@hotmail.com</strong>
-            </div>
+          <a href="mailto:Vu000118@algonquinlive.com" className="contact-card">
+            <span>College Email</span>
+            <strong>Vu000118@algonquinlive.com</strong>
           </a>
 
           <a
-            href="https://github.com/Alexvu31/QubitTouchdown"
+            href="https://github.com/Alexvu31"
             target="_blank"
             rel="noreferrer"
             className="contact-card"
           >
-            <div>
-              <span>GitHub</span>
-              <strong>View my repositories</strong>
-            </div>
+            <span>GitHub</span>
+            <strong>github.com/Alexvu31</strong>
           </a>
 
           <a
@@ -44,16 +43,11 @@ function Contact() {
             rel="noreferrer"
             className="contact-card"
           >
-            <div>
-              <span>LinkedIn</span>
-              <strong>Connect with me</strong>
-            </div>
+            <span>LinkedIn</span>
+            <strong>Connect on LinkedIn</strong>
           </a>
-
         </div>
-
       </div>
-
     </section>
   );
 }
