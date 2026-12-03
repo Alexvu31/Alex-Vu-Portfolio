@@ -1,4 +1,4 @@
-import { Award, Briefcase } from "lucide-react";
+import { Award, Briefcase, Download } from "lucide-react";
 import { useState } from "react";
 
 const leadershipItems = [
@@ -83,12 +83,23 @@ function Experience() {
   return (
     <section id="experience" className="section">
       <div className="section-container">
-        <div className="section-heading">
-          <span className="section-kicker">
-            <Award size={14} />
-            Track Record
-          </span>
-          <h2>Experience &amp; Leadership</h2>
+        <div className="section-heading" style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: 16 }}>
+          <div>
+            <span className="section-kicker">
+              <Award size={14} />
+              Track Record
+            </span>
+            <h2>Experience &amp; Leadership</h2>
+          </div>
+
+          <a
+            href="/Alex-Vu-Resume.docx"
+            download="Alex-Vu-Resume.docx"
+            className="btn secondary"
+          >
+            <Download size={16} />
+            Download Resume (.docx)
+          </a>
         </div>
 
         <div className="experience-tabs" role="tablist">

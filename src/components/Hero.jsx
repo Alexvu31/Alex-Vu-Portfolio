@@ -1,4 +1,4 @@
-import { Briefcase, Code2, ExternalLink, Guitar, PlayCircle, Smartphone } from "lucide-react";
+import { Briefcase, Code2, ExternalLink, FileText, Guitar, PlayCircle, Smartphone } from "lucide-react";
 import cartoonAvatar from "../assets/alex-cartoon-avatar.jpg";
 
 function Hero() {
@@ -99,6 +99,14 @@ function Hero() {
           >
             <ExternalLink size={15} />
             Google Play
+          </a>
+          <a
+            href="/Alex-Vu-Resume.docx"
+            download="Alex-Vu-Resume.docx"
+            className="social-pill"
+          >
+            <FileText size={15} />
+            Resume
           </a>
         </div>
       </div>
