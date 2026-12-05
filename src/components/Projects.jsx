@@ -27,10 +27,10 @@ const projects = [
     demo: null
   },
   {
-    title: "Shadow Branch Analyzer (CIPS/IBM 1st Place)",
+    title: "Bob Logbook (CIPS/IBM 1st Place)",
     description:
-      "Awarded 1st place at the CIPS/IBM hackathon: an application that reads export files and outputs the contents of a shadow branch as a structured chat log.",
-    technologies: ["Hackathon Winner", "Export Parsing", "Chat Log Engine"],
+      "Awarded 1st place at the CIPS/IBM hackathon: an application that captures every IBM Bob session into a git shadowbranch anyone can read, browse and build on in real time or asynchronously.",
+    technologies: ["Hackathon Winner", "Shadow Branch", "IBM Bob"],
     github: "https://github.com/Alexvu31/Minhnions-IBM-Hackathon",
     demo: null
   },
